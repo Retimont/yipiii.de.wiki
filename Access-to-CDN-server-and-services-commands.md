@@ -16,4 +16,4 @@ vi /etc/monit/monitrc
 
 - Monit console
 
-http://cdn.yipiii.com:2812/
+http: //cdn.yipiii.com:2812/
